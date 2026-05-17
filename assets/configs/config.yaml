@@ -1,0 +1,37 @@
+camera:
+    camera_name1: "WN"
+    camera_name2: "WEBCAM"
+    camera_name3: "USB Camera"
+    width: 1080
+    height: 720
+    fps: 60
+    camera_zoom: 1
+    Q0_rect: 0.4
+    video_fps: 30
+hardware:
+    position_ratio: -1/1300
+    device_name: "USB Serial Port"
+    default_port: COM8
+    serial_delay: 0.04
+    repeat_command: True
+    repeat_after: 0.09
+shooting:
+    duration: 0.09
+    space: 0.15
+    mode: lienthanh
+scoring:
+    offset_distance: 120
+    angle_interpolation: 0.4
+    error_distance_ratio: 1 
+    error_R : 30
+    time_limit: 7
+    L1: 0.7
+    L2: 0.6
+    L3: 0.5
+    min_shoot_num: 5
+testing:
+    start_audio_after: 2
+development:
+    show_apature: False
+    show_line: False
+    flip_icon_threshold: 0.02
